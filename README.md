@@ -28,13 +28,13 @@ Chosen Model Path & Tuning
 
 Main Finding
 
-On the untouched 20% test set (2,466 sessions), the tuned Random Forest model outperformed the Logistic Regression baseline, achieving 90.06% test accuracy and 54.97% test recall—correctly identifying 210 of 382 actual purchases (with 2,011 true negatives, 73 false positives, and 172 false negatives). Feature importance analysis showed that PageValues (~0.352), ProductRelated_Duration (~0.089), and ExitRates (~0.086) contributed most strongly to the model's predictions.
+On the untouched 20% test set (2,466 sessions), the tuned Random Forest model outperformed the Logistic Regression baseline, achieving 90.06% test accuracy and 54.97% test recall (versus 88.73% accuracy and 37.96% recall for Logistic Regression). Random Forest correctly identified 210 of 382 actual purchases (catching 65 more buyers than the baseline, with 2,011 true negatives, 73 false positives, and 172 false negatives). Feature importance analysis showed that PageValues (~0.352), ProductRelated_Duration (~0.089), and ExitRates (~0.086) contributed most strongly to the model's predictions.
 
 Final Untouched Test Set Comparison
 
 
 Model	Final Settings	Test Accuracy	Test Recall (Positive = Purchase)
 Logistic Regression (Baseline)
-	Default (StandardScaler + One-Hot Encoding)	[Paste Cell 8 Acc]	[Paste Cell 8 Recall]
+	Default (StandardScaler + One-Hot Encoding)	0.8873	0.3796
 Random Forest (Chosen)
 	n_estimators=200, max_depth=None	0.9006	0.5497
